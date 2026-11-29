@@ -108,5 +108,5 @@ MATH_HELP = [
 
 # Import detection
 IMPORT_NAME = "math"
-IMPORT_CHECK = "math\."
+IMPORT_CHECK = r"math\."
 IMPORT_STATEMENT = "import math"
