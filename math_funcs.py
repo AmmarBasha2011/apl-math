@@ -44,7 +44,7 @@ MATH_CONSTANTS = {
     "طا": "math.pi",
     "ي": "math.e",
     "تان": "math.tau",
-    "لانه��ي": "math.inf",
+    "لانهائي": "math.inf",
 }
 
 MATH_CONSTANT_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(MATH_CONSTANTS.keys(), key=len, reverse=True)) + r")(?![\w\u0600-\u06FF])"
@@ -99,6 +99,11 @@ MATH_HELP = [
     "وتر                - hypot",
     "# تحويل زوايا",
     "درجات/راديان        - degrees/radians",
+    "# ثوابت (بلا أقواس)",
+    "طا                  - math.pi",
+    "ي                   - math.e",
+    "تان                 - math.tau",
+    "لانهائي             - math.inf",
     "# دوال خاصة",
     "دالة_الخطأ          - erf",
     "دالة_الخطأ_المكملة  - erfc",
